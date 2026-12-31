@@ -1,0 +1,20 @@
+body { min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:22px 14px;background:radial-gradient(ellipse at 16% 0%,#dcd1ffbf,transparent 59%),radial-gradient(ellipse at 98% 90%,#d7e1ffc9,transparent 55%),#f8f8ff }
+body::before { content:'';position:fixed;inset:0;background:radial-gradient(#927edf30 .8px,transparent 1px) 0 0/17px 17px;pointer-events:none }
+.signin { isolation:isolate;overflow:hidden;width:min(460px,100%);padding:0;border:1px solid white;border-radius:27px;box-shadow:0 22px 80px #5040821a,0 4px 15px #6754ac0d;background:white }
+.art { position:relative;height:164px;background:#e9e3fe url('/hero.webp') 70% 46%/cover no-repeat }
+.art .brand { position:absolute;left:7%;top:42%;gap:6px;font-size:23px }
+.art .brand img { width:36px }
+form { padding:30px 38px 38px }
+h1 { font-size:26px;letter-spacing:.4px }h1 span { color:var(--purple);font-size:22px }
+p { margin:8px 0 24px;color:var(--muted) }
+label { display:block;font-weight:600;margin:18px 0 7px;color:var(--ink) }
+.field { display:flex;align-items:center;gap:11px;padding-left:14px;border:1px solid #dfe0ee;border-radius:12px;background:#fbfbff;color:#85899f }
+.field:focus-within { border-color:#9476f4;box-shadow:0 0 0 3px var(--soft);color:var(--purple) }
+svg { fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;width:19px;height:19px }
+.field input { min-width:0;flex:1;height:47px;padding:0 6px 0 0;color:var(--ink);outline:none;border:none;background:transparent }
+#reveal { width:44px;height:44px }
+#reveal[aria-pressed=false] .slash { display:none }
+#warning { color:#c43653;font-size:13px;min-height:34px;line-height:1.5;padding:7px 0 }
+#enter { height:48px;font-size:15px;gap:10px }
+@media(max-width:480px){ .art { height:36vw;min-height:114px }.art .brand { font-size:18px;left:5% }.art .brand img { width:29px }form { padding:24px }h1 { font-size:23px }.field input { font-size:16px } }
+@media(max-height:620px){ .art { height:108px;background-position:62% 48% }form { padding-block:20px }p { margin-bottom:10px }label { margin-top:10px } }

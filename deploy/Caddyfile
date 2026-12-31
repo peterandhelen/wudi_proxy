@@ -1,0 +1,15 @@
+https://proxy.example.com {
+	header {
+		Strict-Transport-Security "max-age=15552000"
+		X-Frame-Options "DENY"
+		-Server
+	}
+	request_body {
+		max_size 8KB
+	}
+	@state path /api/state
+	encode @state gzip
+	reverse_proxy 127.0.0.1:17890 {
+		header_up X-Real-IP {remote_host}
+	}
+}

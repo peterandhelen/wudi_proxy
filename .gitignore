@@ -1,0 +1,19 @@
+node_modules/
+.runtime/
+.data/
+*.log
+.env
+.env.*
+*.pem
+*.key
+*.ppk
+*.tar.gz
+*.zip
+__pycache__/
+# Private configuration, including copies outside the runtime directory
+admin.json
+admin.json.tmp
+sources.json
+feeds.json
+settings.json
+snapshot.json

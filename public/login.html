@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1ff">
+  <title>管理员登录 · NekoLink</title>
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/login.css">
+  <script type="module" src="/login.js"></script>
+</head>
+<body>
+  <main class="signin">
+    <div class="art" aria-hidden="true"><div class="brand"><img src="/logo.svg" alt=""><span>Neko<b>Link</b></span></div></div>
+    <form id="login" method="post" action="/api/login">
+      <h1>管理员登录 <span aria-hidden="true">✦</span></h1>
+      <p>使用管理员账号进入节点控制台</p>
+      <label for="email">邮箱</label>
+      <div class="field"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg><input id="email" type="email" name="email" autocomplete="username" maxlength="254" required placeholder="请输入管理员邮箱"></div>
+      <label for="password">密码</label>
+      <div class="field"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 14v3"/></svg><input id="password" type="password" name="password" autocomplete="current-password" maxlength="256" required placeholder="请输入密码"><button type="button" id="reveal" aria-pressed="false" aria-label="显示密码"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12Q12-4 22 12 12 28 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="slash" d="m3 3 18 18"/></svg></button></div>
+      <div role="alert" id="warning"></div>
+      <button type="submit" id="enter" class="primary">登录控制台 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+    </form>
+  </main>
+</body>
+</html>

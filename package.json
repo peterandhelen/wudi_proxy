@@ -1,0 +1,19 @@
+{
+  "name": "nekolink-local",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.mjs",
+    "setup": "node setup.mjs",
+    "test": "node --test --test-concurrency=1"
+  },
+  "dependencies": {
+    "country-flag-icons": "1.6.22",
+    "fflate": "0.8.4",
+    "ipaddr.js": "2.5.0",
+    "mmdb-lib": "3.0.7",
+    "yaml": "2.9.1"
+  }
+}
